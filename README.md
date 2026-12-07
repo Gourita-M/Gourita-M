@@ -2,7 +2,7 @@
 
 💻 Full-Stack Developer passionate about building modern web applications.
 
-🚀 Currently working with **React, TypeScript, Express.js, Laravel, and PostgreSQL**
+🚀 Currently working with **Java, SpringBoot and PostgreSQL**
 
 🌱 Exploring **Docker, DevOps practices, and AI integrations**
 
