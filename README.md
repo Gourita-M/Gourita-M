@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Hi, I'm Gourita 👋</h1>
+<h1>Hi, I'm Mouad Gourita 👋</h1>
 <h3>Full-Stack Developer</h3>
 <p>Building modern web applications with <strong>Java, Spring Boot, and PostgreSQL</strong>.</p>
 <p>Exploring <strong>Docker, DevOps, and AI integrations</strong>.</p>
