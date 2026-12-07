@@ -67,11 +67,11 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Gourita-M&theme=tokyonight&show_icons=true&hide_border=true" alt="Gourita's GitHub stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gourita-M&theme=tokyonight" alt="Gourita's GitHub stats" />
   <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Gourita-M&theme=tokyonight&hide_border=true" alt="Gourita's GitHub streak" />
 </p>
 <p align="center">
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gourita-M&theme=tokyonight&layout=compact&hide_border=true" alt="Most used languages" />
+  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gourita-M&theme=tokyonight" alt="Languages used across repositories" />
 </p>
 
 ---
